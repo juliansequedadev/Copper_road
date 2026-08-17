@@ -1,0 +1,318 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* =========================
+   FONDO AUTH (IMAGEN)
+========================= */
+
+.auth-overlay {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("../img/default_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: rgba(0, 0, 0, 0.2);
+    background-blend-mode: overlay;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* =========================
+   TARJETA AUTH
+========================= */
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #fff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 60vh; /* si es pequeño, ocupa al menos 60% de la pantalla */
+    max-height: none;
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+/* =========================
+   HR (SEPARADOR)
+========================= */
+
+.auth-card hr {
+    height: 1px;
+    background-color: #e0e0e0;
+    border: none;
+    margin: 15px 0 25px 0;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+
+.auth-card form label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.auth-card form input,
+.auth-card form select {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #47bafd;
+    font-size: 14px;
+}
+
+/* =========================
+   PASSWORD CON BOTÓN 👁️
+========================= */
+
+.pass {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+}
+
+.pass input {
+    flex: 1;
+    margin-bottom: 0;
+    height: 40px;
+}
+
+.pass button {
+    width: 44px;
+    height: 40px;
+    padding: 0;
+    background-color: #FF8C00;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.pass button img {
+    width: 20px;
+    height: 20px;
+}
+
+.pass button:hover {
+    background-color: #e67600;
+    transform: scale(1.05);
+}
+
+.pass button:active {
+    transform: scale(0.95);
+}
+
+/* =========================
+   TOOLTIP
+========================= */
+
+.pass button::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: #fff;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.pass button:hover::after {
+    opacity: 1;
+}
+
+/* =========================
+   BOTÓN PRINCIPAL
+========================= */
+
+.auth-card form button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #FF8C00;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.auth-card form button[type="submit"]:hover {
+    background-color: #e67600;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-links a {
+    text-decoration: none;
+    color: #a35a00;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   ERRORES
+========================= */
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* =========================
+   ESTILO RESPONSIVE PARA CELULARES
+========================= */
+
+@media (max-width: 500px) {
+
+    /* Contenedor de fondo */
+    .auth-overlay {
+        min-height: 100vh;
+        width: 100%;
+        padding: 15px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow-y: auto; 
+    }
+
+    /* Tarjeta de formulario */
+    .auth-card {
+        width: 90vw;
+        max-width: 100%;
+        min-height: 90%; 
+        padding: 20px;
+        border-radius: 10px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+
+    .auth-card h2 {
+        font-size: 22px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .auth-card form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .auth-card form .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .auth-card form label {
+        font-size: 16px;
+    }
+
+    .auth-card form input,
+    .auth-card form select,
+    .pass input {
+        font-size: 16px;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #47bafd;
+    }
+
+    .pass {
+        gap: 8px;
+    }
+
+    .pass button {
+        width: 44px;
+        height: 44px;
+    }
+
+    .pass button img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .auth-card form button[type="submit"] {
+        font-size: 16px;
+        padding: 12px;
+        margin-top: 12px;
+    }
+
+    .auth-links {
+        margin-top: 15px;
+    }
+
+    .auth-links a {
+        font-size: 14px;
+    }
+
+    .error {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+}

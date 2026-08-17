@@ -1,0 +1,396 @@
+/* =========================
+   RESET Y TIPOGRAFÍA
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   GRID Y TARJETAS GENERALES
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+/* =========================
+   TITULOS
+========================= */
+
+.titulo-centrado {
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
+
+
+/* =========================
+   BOTONES ESTÁNDAR DEL PROYECTO
+========================= */
+
+.btn,
+.btn-disabled,
+.btn-accion,
+a.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #FF8C00;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover,
+.btn-accion:hover,
+a.btn:hover {
+    background-color: #e67600;
+}
+
+.btn-disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+.btn-disabled:hover {
+    background-color: #888;
+}
+
+/* =========================
+   TABLAS ESTÁNDAR
+========================= */
+
+.tabla-general {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+.tabla-general th,
+.tabla-general td {
+    border: 1px solid #b9b9b9;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabla-general th {
+    background-color: #222;
+    color: white;
+    font-weight: bold;
+}
+
+.tabla-general tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabla-general tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* =========================
+   FORMULARIOS ESTÁNDAR
+========================= */
+
+.form-general {
+    max-width: 480px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px #ccc;
+    box-sizing: border-box;
+}
+
+.form-general label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.form-general input,
+.form-general select,
+.form-general textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #47bafd;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-general textarea {
+    resize: vertical;
+}
+
+/* =========================
+   BOTONES EN FORMULARIOS
+========================= */
+
+.form-general .form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-general .form-actions button,
+.form-general .form-actions a.btn {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.form-general .btn-cancelar {
+    background-color: #888;
+}
+
+.form-general .btn-cancelar:hover {
+    background-color: #6f6f6f;
+}
+
+/* ========================= 
+  BOTONES E INPUTS NEUTRALES
+========================= */
+
+form input,
+form select,
+form textarea {
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #47bafd;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+form button {
+    background-color: #FF8C00;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e67600;
+}
+
+
+/* =========================
+   INPUT PASSWORD CON BOTÓN
+========================= */
+
+.pass {
+    display: flex;
+    gap: 5px;
+}
+
+.pass button {
+    width: 60px;
+}
+
+/* =========================
+   DASHBOARD (ADMIN / EMPLEADO)
+========================= */
+
+.dashboard-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.dashboard-main h3,
+.dashboard-main h2,
+.dashboard-main p {
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
+
+.dashboard-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+}
+
+.dashboard-list li a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #FF8C00;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.dashboard-list li a:hover {
+    background-color: #e67600;
+}
+
+.full-width-hr {
+    display: block;
+    position: relative;
+    left: 50%;
+    width: 100vw;
+    height: 2px;
+    background-color: #999;
+    border: none;
+    margin: 20px 0;
+    transform: translateX(-50%);
+}
+
+/* =========================
+   ERRORES Y MENSAJES
+========================= */
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* =========================
+   BOTÓN VOLVER (LEGACY)
+========================= */
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    background-color: #FF8C00;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.btn-volver:hover {
+    background-color: #e67600;
+}
+
+
+/* =========================
+   COMENTARIOS
+========================= */
+
+.comment-item {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.comment-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-body {
+    flex: 1;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #555;
+}
+
+.comment-text {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* Acciones editar / eliminar */
+.comment-owner-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.comment-owner-actions a {
+    font-size: 13px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+/* =========================
+   BOTONES FORMULARIOS COMENTARIOS
+========================= */
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+    height: 36px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: normal;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Publicar */
+.btn-primary {
+    background: #ff6a00;
+    color: #fff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #e85d00;
+}
+
+/* Cancelar */
+.btn-secondary {
+    background: #00a9d3;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background: #00a1c9;
+}
